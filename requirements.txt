@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+scikit-learn
+lightgbm
+torch
+transformers
+pyarrow
+tabpfn==2.0.9
+chronos-forecasting==2.3.2
